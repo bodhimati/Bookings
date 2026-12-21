@@ -1,14 +1,16 @@
 key,as_of,section,event,type,start,days_to_go,window_days,booked,new_7d,capacity,spaces_left,pct_booked,revenue,past_by_now,occ_booked,men,men_cap,women,women_cap,other,predicted_places,predicted_revenue,status,target_booked,target_spaces_left,target_pct,target_revenue
-2027-02-07-9,2026-12-14,featured,Working Retreat,Retreat,2027-02-07,55,90,14,0,22,8,0.636,2440,13.7,14,7,11,7,11,0,18,3151,On track,17,5,0.773,2577
-2027-01-08-4,2026-12-14,main,Buddhism and 12-Step Weekend Retreat,Retreat,2027-01-08,25,90,12,2,52,40,0.231,2850,18.3,12,5,24,7,28,0,26,5831,Behind,32,20,0.615,6994
-2027-01-11-5,2026-12-14,main,Introduction to Buddhism & Meditation Course,Course,2027-01-11,28,60,5,2,40,35,0.125,560,7.0,5,,,,,,20,2313,Behind,22,18,0.55,2547
-2027-01-15-6,2026-12-14,main,Buddhism & Meditation Weekend,Retreat,2027-01-15,32,90,13,3,52,39,0.25,3130,13.7,13,9,24,4,28,0,28,6616,On track,29,23,0.558,6711
-2027-01-22-7,2026-12-14,main,Yoga for Meditation Weekend,Retreat,2027-01-22,39,90,10,1,58,48,0.172,2710,15.0,10,1,19,9,31,0,26,6649,Behind,31,27,0.534,7966
-2027-01-29-8,2026-12-14,main,Buddhism and Deep Ecology Retreat,Retreat,2027-01-29,46,90,14,3,52,38,0.269,3540,8.3,14,4,24,10,28,0,43,10177,Ahead,37,15,0.712,8527
-2027-02-22-10,2026-12-14,main,Introduction to Buddhism & Meditation Course,Course,2027-02-22,70,60,1,0,40,39,0.025,130,2.0,1,,,,,,21,2427,Behind,22,18,0.55,2547
-2027-02-24-11,2026-12-14,main,Buddhism and Meditation Immersion Retreat,Retreat,2027-02-24,72,90,6,1,52,46,0.115,1160,5.3,6,2,24,4,28,0,34,10056,On track,33,19,0.635,9853
-2027-03-05-12,2026-12-14,main,Sub30 Weekend Retreat,Retreat,2027-03-05,81,90,7,3,52,45,0.135,910,8.0,7,2,24,5,28,0,47,6682,Behind,48,4,0.923,5700
-2026-12-22-0,2026-12-14,winter,Winter Retreat – All 10 days,Retreat,2026-12-22,8,150,40,0,53,13,0.755,17754,43.7,40,10,24,30,29,0,44,22141,Behind,48,5,0.906,23227
-2026-12-22-1,2026-12-14,winter,Winter Retreat – First 5 days,Retreat,2026-12-22,8,150,46,2,61,15,0.754,13965,48.7,46,16,32,30,29,0,49,16143,Behind,51,10,0.836,16137
-2026-12-27-3,2026-12-14,winter,Winter Retreat – Last 5 days,Retreat,2026-12-27,13,150,62,8,62,0,1.0,20026,60.7,62,39,39,23,23,0,62,20773,Ahead,62,0,1.0,20868
-2026-12-23-2,2026-12-14,winter,Winter Intensive Retreat,Retreat,2026-12-23,9,150,50,4,50,0,1.0,25570,45.0,50,24,24,26,26,0,50,26365,Ahead,47,3,0.94,24160
+2027-02-03-9,2026-12-21,featured,Life with Full Attention,Course,2027-02-03,44,60,0,0,94,94,0.0,0,4.7,0,,,,,,94,11692,Behind,94,0,1.0,19965
+2027-02-07-10,2026-12-21,featured,Working Retreat,Retreat,2027-02-07,48,90,14,0,22,8,0.636,2440,13.7,14,7,11,7,11,0,18,3151,On track,17,5,0.773,2577
+2027-01-08-4,2026-12-21,main,Buddhism and 12-Step Weekend Retreat,Retreat,2027-01-08,18,90,17,3,52,35,0.327,4000,23.0,17,8,24,9,28,0,26,5906,Behind,32,20,0.615,6994
+2027-01-11-5,2026-12-21,main,Introduction to Buddhism & Meditation Course,Course,2027-01-11,21,60,8,3,40,32,0.2,885,9.0,8,,,,,,21,2427,Behind,22,18,0.55,2547
+2027-01-15-6,2026-12-21,main,Rediscovering the Sacred,Retreat,2027-01-15,25,90,18,5,52,34,0.346,4230,,18,11,24,7,28,0,,,New – no past run,,,,
+2027-01-22-7,2026-12-21,main,Yoga for Meditation Weekend,Retreat,2027-01-22,32,90,13,3,58,45,0.224,3475,15.7,13,1,19,12,31,0,28,7254,Behind,31,27,0.534,7966
+2027-01-29-8,2026-12-21,main,Buddhism and Deep Ecology Retreat,Retreat,2027-01-29,39,90,14,0,52,38,0.269,3540,10.0,14,4,24,10,28,0,41,9783,Ahead,37,15,0.712,8527
+2027-02-22-11,2026-12-21,main,Introduction to Buddhism & Meditation Course,Course,2027-02-22,63,60,1,0,40,39,0.025,130,2.3,1,,,,,,21,2389,Behind,22,18,0.55,2547
+2027-02-24-12,2026-12-21,main,Buddhism and Meditation Immersion Retreat,Retreat,2027-02-24,65,90,8,2,52,44,0.154,1880,6.0,8,3,24,5,28,0,35,10455,Ahead,33,19,0.635,9853
+2027-03-05-13,2026-12-21,main,Sub30 Weekend Retreat,Retreat,2027-03-05,74,90,11,4,52,41,0.212,1490,9.7,11,5,24,6,28,0,49,7014,Ahead,48,4,0.923,5700
+2027-03-18-14,2026-12-21,main,Confronting the Guru: Men's Long Weekend,Retreat,2027-03-18,87,90,18,15,58,40,0.31,4060,3.7,18,18,,0,,0,58,14339,Ahead,53,5,0.914,13942
+2026-12-22-0,2026-12-21,winter,Winter Retreat – All 10 days,Retreat,2026-12-22,1,150,38,0,49,11,0.776,17054,46.3,38,9,20,29,29,0,39,19793,Behind,48,1,0.98,23227
+2026-12-22-1,2026-12-21,winter,Winter Retreat – First 5 days,Retreat,2026-12-22,1,150,49,4,65,16,0.754,15295,51.3,49,20,36,29,29,0,49,16253,Behind,51,14,0.785,16137
+2026-12-27-3,2026-12-21,winter,Winter Retreat – Last 5 days,Retreat,2026-12-27,6,150,62,4,65,3,0.954,20696,63.0,62,39,42,23,23,0,65,21666,Behind,65,0,1.0,20868
+2026-12-23-2,2026-12-21,winter,Winter Intensive Retreat,Retreat,2026-12-23,2,150,50,0,50,0,1.0,25770,47.0,50,24,24,26,26,0,50,26365,Ahead,47,3,0.94,24160
